@@ -1,1 +1,2 @@
 -- users and lessons schema
+-- progress and streak tables
