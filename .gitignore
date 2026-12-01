@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+build/
+*.iml
+.flutter-plugins
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets and local config
+.env
+*.keystore
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
